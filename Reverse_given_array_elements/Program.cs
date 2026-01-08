@@ -27,7 +27,7 @@ namespace Reverse_given_array_elements
         }
     }
 }
-/*
+/* output:
  1 2 3 4 5
 Reversed Array
 5 4 3 2 1
